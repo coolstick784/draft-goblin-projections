@@ -1,11 +1,11 @@
 {
   "schemaVersion": "draft-goblin-projection-feed-manifest-v2",
-  "generatedAt": "2026-12-24T17:19:09.615Z",
-  "expiresAt": "2026-12-25T19:19:09.615Z",
+  "generatedAt": "2026-12-25T17:17:00.424Z",
+  "expiresAt": "2026-12-26T19:17:00.424Z",
   "bundle": {
-    "snapshotId": "pf_3f05d4657b8814f1164cf2cf",
-    "url": "https://coolstick784.github.io/draft-goblin-projections/projections/snapshots/pf_3f05d4657b8814f1164cf2cf.json",
-    "sha256": "3f05d4657b8814f1164cf2cff9f044c4d9999c267b60538df66d1c471e950834",
-    "bytes": 470136
+    "snapshotId": "pf_c3368047321a707e34297fca",
+    "url": "https://coolstick784.github.io/draft-goblin-projections/projections/snapshots/pf_c3368047321a707e34297fca.json",
+    "sha256": "c3368047321a707e34297fcaa13e7e6234f8afd131e0102862ceeb5633d6b2e7",
+    "bytes": 470154
   }
 }
